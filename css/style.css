@@ -359,39 +359,84 @@ body {
   border-radius: var(--radius-xl);
 }
 .vision {
+  padding: 40px 24px;
+  background-color: var(--color-background);
+}
+
+.vision__container {
+  margin-inline: auto;
+}
+
+.vision__title {
+      flex-shrink: 0;
+        font-family: var(--font-primary);
+        font-size: var(--fs-h1);
+        font-weight: var(--fw-regular);
+        line-height: 1.2;
+        color: var(--clr-primary-300);
+        text-align: center;
+}
+
+.vision__list {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 32px;
+
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+}
+
+.vision__item {
+  text-align: center;
+  flex: 0 1 auto;
+  max-width: 256px;
+  font-size: 1.4rem;
+}
+
+.vision__item::before {
+  content: "";
+  position: absolute;
+  top: 0.7em;
+  left: 0;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--color-primary);
+}
+.vision {
+  padding: 20px 40px;
+}
+
+.vision__container {
+  width: 100%;
+  margin-inline: auto;
+}
+
+/* Heading */
+.vision__heading {
   display: flex;
   align-items: center;
-  text-align: center;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 40px;
 }
-.vision__grid {
-  display: inline-flex;
-  align-items: center;
-  gap: 2.6875rem;
-  padding-top: 16px;
-}
-.vision-card {
-  width: 12.9375rem;
-  color: var(--Neutral-900, #2e2e2c);
-  text-align: center;
 
-  /* body-S-bold */
-  font-family: "DM Sans";
-  font-size: 1rem;
-  font-style: normal;
-  font-weight: 600;
-  line-height: normal;
+
+
+.vision__line {
+  flex: 1;
+    /* max-width: 38rem; */
+    height: 2px;
+    max-width: var(--container-width);
+    background: var(--clr-accent-300);
 }
-.vision-card__icon {
-  display: grid;
-  width: 3.5rem;
-  height: 3.5rem;
-  place-items: center;
-  margin: 0 auto var(--space-16);
-  border-radius: 50%;
-  background: var(--clr-secondary-500);
-  color: var(--clr-white);
-  font-size: 1.85rem;
-}
+
+
+
+
 /* ========================================
         SECTION HEADER
 ======================================== */
@@ -405,7 +450,18 @@ body {
   padding-top: var(--space-24);
   padding-bottom: var(--space-24);
 }
-
+.Ayurveda__list{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 2rem;
+}
+.Ayurveda__item{
+  padding: 4px;
+}
+.Ayurveda__item:last-child{
+  padding-bottom: 2rem;
+}
 .section-header__line {
   flex: 1;
   /* max-width: 38rem; */
@@ -473,7 +529,7 @@ body {
 ======================================== */
 
 .purposes {
-  padding: var(--space-40) 0;
+  padding: var(--space-24) 0;
 }
 
 .purpose-grid {
@@ -1182,8 +1238,8 @@ body
   width: 100%;
 }
 .therapy-card__image {
-  height: 240px;
-  overflow: hidden;
+  height: auto;
+  /* overflow: hidden; */
 }
 
 .therapy-card__image img {
@@ -2802,4 +2858,147 @@ body
   border-color: var(--clr-primary-600);
   background-color: rgba(112, 174, 190, 0.12);
   box-shadow: 0 0 0 2px var(--clr-primary-600);
+}
+
+.section-header {
+  text-align: center;
+  /* margin-bottom: 50px; */
+}
+
+.section-header h2 {
+  color: var(--clr-primary-500);
+  margin-bottom: 16px;
+}
+
+.categories__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.category-card {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: inherit;
+  border: 1px solid #dce8d4;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #fff;
+  transition: transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.category-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.10);
+}
+
+.category-card__image {
+  height: 260px;
+  overflow: hidden;
+}
+
+.category-card__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.category-card:hover img {
+  transform: scale(1.05);
+}
+
+.category-card__content {
+  padding: 28px;
+}
+
+.category-card h3 {
+  color: var(--clr-primary-500);
+  margin-bottom: 14px;
+}
+
+.category-card p {
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.category-card span {
+  color: #a88b58;
+  font-weight: 600;
+}
+
+@media (max-width: 900px) {
+  .categories__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .categories__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.back-button-wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 30px 0 30px;
+}
+
+.back-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 32px;
+  background-color: var(--clr-primary-500);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.back-button:hover {
+  transform: translateY(-3px);
+  opacity: 0.9;
+}
+.ayurveda-principles {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin: 40px 0;
+}
+
+.principle-card {
+  padding: 28px 20px;
+  border: 2px solid #dce8d4;
+  border-radius: 12px;
+  text-align: center;
+  background-color: #fff;
+}
+
+.principle-card h3 {
+  color: var(--clr-primary-500);
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.principle-card p {
+  font-size: 18px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+@media (max-width: 900px) {
+  .ayurveda-principles {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .ayurveda-principles {
+    grid-template-columns: 1fr;
+  }
 }
