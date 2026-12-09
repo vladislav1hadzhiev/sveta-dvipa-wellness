@@ -420,7 +420,7 @@
     overflow: hidden;
   }
   .header{
-    position: fixed;
+    position: relative;
     top: 0px;
     left: 50%;
     transform: translateX(-50%);
@@ -437,9 +437,7 @@
 .header-divider{
   display: none;
 }
-  .hero{
-    padding-top: 260px;
-  }
+  
   .navigation{
     padding-bottom: 0;
   }
@@ -754,7 +752,10 @@
   .logo {
     grid-area: logo;
   }
-
+  .vision__list{
+    flex-direction: column;
+    gap: 14px;
+  }
   .header__menu-toggle {
     grid-area: menu;
     display: flex;
@@ -958,9 +959,7 @@
   .header .container {
     gap: 8px;
   }
- .hero {
-        padding-top: 280px;
-    }
+ 
   .section-description {
     width: 100%;
   }
@@ -1084,9 +1083,7 @@
   .container{
     padding-inline: 1rem;
   }
-  .hero {
-        padding-top: 310px;
-    }
+  
   .hero__description p{
     font-size: 1.4rem;
   }
@@ -1162,9 +1159,7 @@
     max-width: 100%;
     overflow-x: hidden;
   }
-  .hero {
-        padding-top: 320px;
-    }
+  
   .header .container {
     gap: 4px;
     padding-inline: 1rem;
