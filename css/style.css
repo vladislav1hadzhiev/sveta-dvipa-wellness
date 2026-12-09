@@ -3000,3 +3000,34 @@ body
     grid-template-columns: 1fr;
   }
 }
+.back-to-home {
+  position: fixed;
+  top: 60px;
+  left: 35px;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 12px 20px;
+
+  color: #8BAFB3;
+  background: #FFFFFF;
+
+  border: 1px solid #8BAFB3;
+  border-radius: 30px;
+
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-decoration: none;
+
+  z-index: 999;
+  transition: all 0.3s ease;
+}
+
+.back-to-home:hover {
+  background: #8BAFB3;
+  color: #FFFFFF;
+  transform: translateX(-3px);
+}
